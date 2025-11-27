@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+@import "tailwindcss";
+
+@theme {
+    --font-Poppins: 'Poppins', sans-serif;
+    --font-OpenSans: 'Open Sans', sans-serif;
+    --font-Roboto: 'Roboto', sans-serif;
+    --font-Volkhov: "Volkhov", serif;
+
+
+    --color-primary: #DF6951;
+}
+
+.swiper,
+.swiper-wrapper,
+.swiper-slide {
+    overflow: visible !important;
+}
+
+.swiperSlide {
+    width: 76% !important;
+    height: 200px !important;
+    transition-duration: 300ms;
+}
+
+.swiper-slide-active {
+    z-index: 10;
+    transform: translateX(0%) scale(1.1) !important;
+}
+
+.swiper-slide:not(.swiper-slide-active) {
+   z-index: 5;
+   transform: translateX(20%) scale(0.9) translateY(-60%) !important;
+}
